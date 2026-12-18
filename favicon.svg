@@ -1,0 +1,25 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64">
+
+    <rect
+        width="64"
+        height="64"
+        rx="6"
+        fill="#191713"/>
+
+    <text
+        x="32"
+        y="47"
+        text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="48"
+        fill="#F2EDE4">V</text>
+
+    <circle
+        cx="52"
+        cy="12"
+        r="3"
+        fill="#B49A73"/>
+
+</svg>
